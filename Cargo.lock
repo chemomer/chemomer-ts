@@ -53,16 +53,16 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
 name = "chemomer"
-version = "1.1.10"
+version = "1.1.18"
 dependencies = [
- "chemomer 1.1.10 (git+https://github.com/chemomer/chemomer?tag=v1.1.10)",
+ "chemomer 1.1.18 (git+https://github.com/chemomer/chemomer?tag=v1.1.18)",
  "wasm-bindgen",
 ]
 
 [[package]]
 name = "chemomer"
-version = "1.1.10"
-source = "git+https://github.com/chemomer/chemomer?tag=v1.1.10#a7480ebb6a11b3730a0e813ddb9be5d41199001f"
+version = "1.1.18"
+source = "git+https://github.com/chemomer/chemomer?tag=v1.1.18#548b10729df8b131dc375407850618829a27e2ad"
 dependencies = [
  "parsanol",
 ]
